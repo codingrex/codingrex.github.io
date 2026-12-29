@@ -26,7 +26,7 @@ baseurl: ""
 # Used for the page's meta description and link previews.
 description: >-
   Homepage of Jingxi Chen, a Ph.D. student at the University of Maryland, College Park,
-  working on image and video generative models, world models, computer vision, and computational photography.
+  working on image/video generation and perception, 4D world models for generative simulation, and robotic vision.
 
 # Header: one line per entry under the name.
 positions:
@@ -34,13 +34,13 @@ positions:
   - Research Intern at Google, Amazon, Dolby
 
 tagline: >-
-  My research focuses on image and video generative models, world models, computer vision, and computational photography.
+  My research focuses on Image/Video Generation & Perception, 4D World Models for Generative Simulation, and Robotic Vision.
 
 # Optional highlighted note under the tagline (markdown), e.g. job-market status.
 # Leave empty to hide it.
 job_note: >-
   I am on the job market for full-time research scientist/engineer roles in
-  Image/Video Generation and World Models. Feel free to reach out.
+  Image/Video Generation and World Models for Generative Simulation and Physical AI. Feel free to reach out.
   [ianchen@umd.edu](mailto:ianchen@umd.edu)
 
 # Bio section (markdown).
